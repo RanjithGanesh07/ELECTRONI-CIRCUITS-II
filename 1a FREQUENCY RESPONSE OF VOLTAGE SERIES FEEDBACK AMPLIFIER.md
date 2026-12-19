@@ -1,5 +1,5 @@
 ## Exp. No. 1(a)
-**Date:**  
+**Date:**  21.43
 ## FREQUENCY RESPONSE OF VOLTAGE SERIES FEEDBACK AMPLIFIER
  dnvkjd
  
